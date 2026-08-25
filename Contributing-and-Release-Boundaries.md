@@ -1,0 +1,42 @@
+# Contributing and Release Boundaries
+
+## Development environment
+
+Contributors use the checked-in universal lock rather than resolving a new dependency set:
+
+```text
+uv sync --frozen --all-extras --group dev --group security
+```
+
+The project documents formatting, linting, type checking, tests, coverage, schema, fixture,
+reference, security, and packaging checks in its repository guidance. Changes to public v0.6
+semantics require a closed schema change, a failure code, a negative test, and an audit-registry
+update; documentation must not imply a broader claim than the implementation supports.
+
+## Publication hygiene
+
+Before any source push intended for publication, the repository requires checks of the source tree,
+staged content, Gitleaks scan, and built wheel/source-distribution archives. Initial staging is built
+from `publication-files.txt`; broad staging is intentionally excluded because it can capture local
+databases, credentials, caches, coverage artifacts, build products, or private paths.
+
+The relevant documented commands are:
+
+```text
+uv run --frozen python scripts/check_publication_hygiene.py --source-tree
+uv run --frozen gitleaks git --redact --config .gitleaks.toml
+uv run --frozen python scripts/check_publication_hygiene.py --staged
+uv build
+uv run --frozen python scripts/check_publication_hygiene.py --archive dist/FILE.whl --archive dist/FILE.tar.gz
+```
+
+## A source push is not an operational claim
+
+Pushing source code does not authorize a tag, a release, deployment, PyPI publication, or an
+operational-assurance claim. The repository's v0.6 package is a Beta research package. External
+security review, restore and soak evidence, live integration evidence, independent review, and
+other release gates remain distinct requirements.
+
+Read the repository's [security guidance](https://github.com/kadubon/collective-phase-control-fabric/blob/main/docs/security.md)
+and [release readiness report](https://github.com/kadubon/collective-phase-control-fabric/blob/main/docs/release-readiness.md)
+before publishing changes.
