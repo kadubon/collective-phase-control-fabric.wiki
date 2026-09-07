@@ -2,6 +2,7 @@
 
 - [Home](Home)
 - [Getting Started](Getting-Started)
+- [Finite Growth Planning](Finite-Growth-Planning)
 - [The CPCF Mental Model](The-CPCF-Mental-Model)
 - [Evidence and Authority](Evidence-and-Authority)
 - [Operational Profile and Scientific Scope](Operational-Profile-and-Scientific-Scope)

@@ -18,6 +18,8 @@ statistical validity, thermodynamic feasibility, physical phase behavior, or run
    trusted time, role separation, and source-of-record boundaries.
 4. [Operational Profile and Scientific Scope](Operational-Profile-and-Scientific-Scope) explains
    what the thirteen-dimensional result means—and what it does not mean.
+5. [Finite Growth Planning](Finite-Growth-Planning) provides offline investment planning,
+   independent policy checking, reoptimized comparison and external evidence reassessment.
 
 ## What CPCF is for
 
