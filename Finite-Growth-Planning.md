@@ -1,5 +1,21 @@
 # Finite Growth Planning
 
+Version 0.7.0 adds an optional [endogenous capability frontier](Endogenous-Capability-Frontier).
+The complete action super-catalogue stays finite and immutable; only its model-enabled subset
+changes after declared outcomes. Pass the separate `--frontier` document consistently to the
+growth commands. Without it, the earlier fixed-catalogue behavior is unchanged.
+
+```text
+cpcf growth example frontier-demo --scenario frontier-chain --json
+cpcf growth plan frontier-demo/contract.json --objects frontier-demo/objects --frontier frontier-demo/frontier.json --output frontier-plan.json
+cpcf growth check-plan frontier-demo/contract.json --objects frontier-demo/objects --frontier frontier-demo/frontier.json --plan frontier-plan.json --json
+```
+
+Activation counts never enter the growth objective. The independent checker reconstructs
+lineage and every active state; restricted comparators reoptimize all remaining reachable
+activation paths. New unsigned evidence-driven proposals retain lineage, depth and expiry.
+No model activation is an observed capability, admission decision or execution authorization.
+
 The explicit offline `cpcf growth` mode chooses a paid capability investment and a
 funded contingent continuation in a declared finite model. It tracks task and research
 capacity together with verification, quality, coverage, shared resource reservations,

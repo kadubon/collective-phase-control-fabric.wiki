@@ -3,6 +3,7 @@
 - [Home](Home)
 - [Getting Started](Getting-Started)
 - [Finite Growth Planning](Finite-Growth-Planning)
+- [Endogenous Capability Frontier](Endogenous-Capability-Frontier)
 - [The CPCF Mental Model](The-CPCF-Mental-Model)
 - [Evidence and Authority](Evidence-and-Authority)
 - [Operational Profile and Scientific Scope](Operational-Profile-and-Scientific-Scope)

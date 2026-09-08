@@ -4,6 +4,11 @@
 workflows. It accepts typed records, validates their provenance and constraints, and projects
 bounded results into an `operational_organization_profile`.
 
+Package 0.7.0 adds [Bounded Endogenous Capability Frontier Expansion](Endogenous-Capability-Frontier):
+an offline finite model in which a declared outcome can enable an already declared latent
+action. Multi-step model activation remains separate from capability admission and external
+execution authority. No external empirical acceleration experiment was performed.
+
 It is useful when a workflow must keep its evidence, authority, resource constraints,
 coordination state, and uncertainty explicit. CPCF does not autonomously operate other systems, and
 it does not certify a collective-superintelligence phase, consciousness, causal acceleration,
@@ -20,6 +25,8 @@ statistical validity, thermodynamic feasibility, physical phase behavior, or run
    what the thirteen-dimensional result means—and what it does not mean.
 5. [Finite Growth Planning](Finite-Growth-Planning) provides offline investment planning,
    independent policy checking, reoptimized comparison and external evidence reassessment.
+6. [Endogenous Capability Frontier](Endogenous-Capability-Frontier) explains latent actions,
+   model activation chains, verification investment and their scientific limits.
 
 ## What CPCF is for
 
