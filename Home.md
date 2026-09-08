@@ -4,10 +4,13 @@
 workflows. It accepts typed records, validates their provenance and constraints, and projects
 bounded results into an `operational_organization_profile`.
 
-Package 0.7.0 adds [Bounded Endogenous Capability Frontier Expansion](Endogenous-Capability-Frontier):
+The 0.7.0 release candidate adds [Bounded Endogenous Capability Frontier Expansion](Endogenous-Capability-Frontier):
 an offline finite model in which a declared outcome can enable an already declared latent
 action. Multi-step model activation remains separate from capability admission and external
 execution authority. No external empirical acceleration experiment was performed.
+
+The current published package is 0.6.1. The candidate requires normal PR review and required CI
+before merge, followed by release-workflow and public PyPI verification.
 
 It is useful when a workflow must keep its evidence, authority, resource constraints,
 coordination state, and uncertainty explicit. CPCF does not autonomously operate other systems, and

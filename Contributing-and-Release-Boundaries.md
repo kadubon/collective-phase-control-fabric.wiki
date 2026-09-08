@@ -33,18 +33,21 @@ uv run --frozen python scripts/check_publication_hygiene.py --archive dist/FILE.
 ## A source push is not an operational claim
 
 Pushing source code does not authorize a tag, a release, deployment, PyPI publication, or an
-operational-assurance claim. The repository's 0.7.0 package is a Beta research package using
+operational-assurance claim. The repository's 0.7.0 candidate is a Beta research package using
 protocol `cpcf.io/v0.6`. The additive frontier kinds preserve the preceding native schema
 identities; package versions do not rename signed historical protocols. External
 security review, restore and soak evidence, live integration evidence, independent review, and
 other release gates remain distinct requirements.
 
-The 0.7.0 release adds eight synthetic frontier scenarios, independent activation checking and
+The 0.7.0 candidate adds eight synthetic frontier scenarios, independent activation checking and
 fresh evidence advancement. The full coverage floor remains 90%, each critical subsystem and
 the aggregate critical suite remain at 95%, and mutation remains at 85%. Wiki updates precede
 release. Trusted PyPI publication uses the existing OIDC workflow after required repository
 checks and normal PR review. A fresh public-index install and artifact/provenance verification
 are required before publication is reported complete.
+
+The current published version is 0.6.1. This candidate documentation does not assert that
+0.7.0 has been merged, released or published to PyPI.
 
 Read the repository's [security guidance](https://github.com/kadubon/collective-phase-control-fabric/blob/main/docs/security.md)
 and [release readiness report](https://github.com/kadubon/collective-phase-control-fabric/blob/main/docs/release-readiness.md)
