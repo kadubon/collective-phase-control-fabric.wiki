@@ -4,10 +4,11 @@ The CPCF 0.7.0 release candidate supports finite planning in which successful re
 another action that was declared in advance. That action may enable a verifier or a further
 investment. This is called **Bounded Endogenous Capability Frontier Expansion**.
 
-The current published version is 0.6.1. The candidate is available on
-[`codex/endogenous-capability-frontier-0.7.0`](https://github.com/kadubon/collective-phase-control-fabric/tree/codex/endogenous-capability-frontier-0.7.0);
-the examples below require that candidate. Normal PR review, required CI, merge, release-workflow
-success and a fresh public-index installation remain separate publication steps.
+The current published version is 0.6.1. The candidate is merged on
+[`main`](https://github.com/kadubon/collective-phase-control-fabric/tree/main);
+the examples below require that candidate. PR #10 was merged after all required checks succeeded,
+using the owner's authorized administrator exception. Release-workflow success and a fresh
+public-index installation remain separate, pending publication steps.
 
 The feature is a finite model and software-control mechanism. No external empirical acceleration
 experiment was performed. It does not establish real-world capability reproduction, collective
@@ -74,10 +75,10 @@ complete growth window in the new plan.
 
 ## Canonical documentation
 
-- [Exact semantics, examples and limitations](https://github.com/kadubon/collective-phase-control-fabric/blob/codex/endogenous-capability-frontier-0.7.0/docs/endogenous-capability-frontier.md)
-- [Generated synthetic results](https://github.com/kadubon/collective-phase-control-fabric/blob/codex/endogenous-capability-frontier-0.7.0/docs/examples/frontier-comparison.json)
-- [Validation scope and release measurements](https://github.com/kadubon/collective-phase-control-fabric/blob/codex/endogenous-capability-frontier-0.7.0/docs/frontier-validation.md)
-- [Paper-to-code mapping](https://github.com/kadubon/collective-phase-control-fabric/blob/codex/endogenous-capability-frontier-0.7.0/docs/growth-research-mapping.md)
+- [Exact semantics, examples and limitations](https://github.com/kadubon/collective-phase-control-fabric/blob/main/docs/endogenous-capability-frontier.md)
+- [Generated synthetic results](https://github.com/kadubon/collective-phase-control-fabric/blob/main/docs/examples/frontier-comparison.json)
+- [Validation scope and release measurements](https://github.com/kadubon/collective-phase-control-fabric/blob/main/docs/frontier-validation.md)
+- [Paper-to-code mapping](https://github.com/kadubon/collective-phase-control-fabric/blob/main/docs/growth-research-mapping.md)
 - [Takahashi (2026), Observing and Accelerating Collective Capability Growth](https://doi.org/10.5281/zenodo.22604358)
 
 The next formal research step is fixed-parameter, set-valued uncertainty with observation-driven

@@ -9,8 +9,10 @@ an offline finite model in which a declared outcome can enable an already declar
 action. Multi-step model activation remains separate from capability admission and external
 execution authority. No external empirical acceleration experiment was performed.
 
-The current published package is 0.6.1. The candidate requires normal PR review and required CI
-before merge, followed by release-workflow and public PyPI verification.
+The current published package is 0.6.1. The 0.7.0 implementation is merged in
+[PR #10](https://github.com/kadubon/collective-phase-control-fabric/pull/10), after all 13 required
+checks passed, using the repository owner's authorized administrator exception. Release-workflow
+completion and a fresh public PyPI installation remain pending.
 
 It is useful when a workflow must keep its evidence, authority, resource constraints,
 coordination state, and uncertainty explicit. CPCF does not autonomously operate other systems, and

@@ -6,8 +6,8 @@ changes after declared outcomes. Pass the separate `--frontier` document consist
 growth commands. Without it, the earlier fixed-catalogue behavior is unchanged.
 
 The following frontier commands require the 0.7.0 candidate; the current published package is
-0.6.1. See the [candidate source](https://github.com/kadubon/collective-phase-control-fabric/tree/codex/endogenous-capability-frontier-0.7.0)
-until the release is merged, published and independently installable from PyPI.
+0.6.1. See the [merged source](https://github.com/kadubon/collective-phase-control-fabric/tree/main)
+until the release is published and independently installable from PyPI.
 
 ```text
 cpcf growth example frontier-demo --scenario frontier-chain --json

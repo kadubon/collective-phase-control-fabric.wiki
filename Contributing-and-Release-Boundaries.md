@@ -43,11 +43,17 @@ The 0.7.0 candidate adds eight synthetic frontier scenarios, independent activat
 fresh evidence advancement. The full coverage floor remains 90%, each critical subsystem and
 the aggregate critical suite remain at 95%, and mutation remains at 85%. Wiki updates precede
 release. Trusted PyPI publication uses the existing OIDC workflow after required repository
-checks and normal PR review. A fresh public-index install and artifact/provenance verification
+checks and the authorized merge decision. A fresh public-index install and artifact/provenance verification
 are required before publication is reported complete.
 
-The current published version is 0.6.1. This candidate documentation does not assert that
-0.7.0 has been merged, released or published to PyPI.
+The current published version is 0.6.1. The 0.7.0 implementation was merged through
+[PR #10](https://github.com/kadubon/collective-phase-control-fabric/pull/10) using an explicitly
+authorized administrator exception after all 13 required checks succeeded. This did not create
+an independent approving review or bypass any CI check. Release and PyPI publication remain pending.
+
+Mutation assurance uses five disjoint shards and verifies their complete catalogue against the
+reviewed 12,284-name fingerprint before applying the unchanged 85% gate. A missing, failed,
+overlapping or incomplete shard cannot establish a passing aggregate result.
 
 Read the repository's [security guidance](https://github.com/kadubon/collective-phase-control-fabric/blob/main/docs/security.md)
 and [release readiness report](https://github.com/kadubon/collective-phase-control-fabric/blob/main/docs/release-readiness.md)
