@@ -4,15 +4,17 @@
 workflows. It accepts typed records, validates their provenance and constraints, and projects
 bounded results into an `operational_organization_profile`.
 
-The 0.7.0 release candidate adds [Bounded Endogenous Capability Frontier Expansion](Endogenous-Capability-Frontier):
+The 0.7.0 release adds [Bounded Endogenous Capability Frontier Expansion](Endogenous-Capability-Frontier):
 an offline finite model in which a declared outcome can enable an already declared latent
 action. Multi-step model activation remains separate from capability admission and external
 execution authority. No external empirical acceleration experiment was performed.
 
-The current published package is 0.6.1. The 0.7.0 implementation is merged in
-[PR #10](https://github.com/kadubon/collective-phase-control-fabric/pull/10), after all 13 required
-checks passed, using the repository owner's authorized administrator exception. Release-workflow
-completion and a fresh public PyPI installation remain pending.
+The current published package is [0.7.0 on PyPI](https://pypi.org/project/collective-phase-control-fabric/0.7.0/).
+[PR #10](https://github.com/kadubon/collective-phase-control-fabric/pull/10) was merged after all
+13 required checks passed, using the repository owner's authorized administrator exception.
+The [release workflow](https://github.com/kadubon/collective-phase-control-fabric/actions/runs/34280433746)
+succeeded. A fresh public-index installation verified the five package versions, offline commands,
+artifact hashes and provenance against the [GitHub Release](https://github.com/kadubon/collective-phase-control-fabric/releases/tag/v0.7.0).
 
 It is useful when a workflow must keep its evidence, authority, resource constraints,
 coordination state, and uncertainty explicit. CPCF does not autonomously operate other systems, and

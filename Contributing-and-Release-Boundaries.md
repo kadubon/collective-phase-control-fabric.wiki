@@ -33,23 +33,33 @@ uv run --frozen python scripts/check_publication_hygiene.py --archive dist/FILE.
 ## A source push is not an operational claim
 
 Pushing source code does not authorize a tag, a release, deployment, PyPI publication, or an
-operational-assurance claim. The repository's 0.7.0 candidate is a Beta research package using
+operational-assurance claim. The repository's 0.7.0 release is a Beta research package using
 protocol `cpcf.io/v0.6`. The additive frontier kinds preserve the preceding native schema
 identities; package versions do not rename signed historical protocols. External
 security review, restore and soak evidence, live integration evidence, independent review, and
 other release gates remain distinct requirements.
 
-The 0.7.0 candidate adds eight synthetic frontier scenarios, independent activation checking and
+The 0.7.0 release adds eight synthetic frontier scenarios, independent activation checking and
 fresh evidence advancement. The full coverage floor remains 90%, each critical subsystem and
 the aggregate critical suite remain at 95%, and mutation remains at 85%. Wiki updates precede
 release. Trusted PyPI publication uses the existing OIDC workflow after required repository
 checks and the authorized merge decision. A fresh public-index install and artifact/provenance verification
 are required before publication is reported complete.
 
-The current published version is 0.6.1. The 0.7.0 implementation was merged through
+The current published version is [0.7.0](https://pypi.org/project/collective-phase-control-fabric/0.7.0/).
+The implementation was merged through
 [PR #10](https://github.com/kadubon/collective-phase-control-fabric/pull/10) using an explicitly
 authorized administrator exception after all 13 required checks succeeded. This did not create
-an independent approving review or bypass any CI check. Release and PyPI publication remain pending.
+an independent approving review or bypass any CI check. The
+[release workflow](https://github.com/kadubon/collective-phase-control-fabric/actions/runs/34280433746)
+succeeded and published through the existing PyPI OIDC trusted publisher after the authorized
+environment approval. Fresh public-index installation, all five import versions, offline
+examples, archive hashes and exact source/tag/workflow provenance were verified.
+
+The release build passed 853 tests with 3 existing database-service skips. Branch-enabled
+combined statement/branch coverage was 91.08% overall and 95.99% in the 557-test critical suite;
+all 14 critical subsystem gates passed. These software results do not establish independent
+operational assurance or empirical acceleration.
 
 Mutation assurance uses five disjoint shards and verifies their complete catalogue against the
 reviewed 12,284-name fingerprint before applying the unchanged 85% gate. A missing, failed,

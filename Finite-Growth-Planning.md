@@ -1,13 +1,14 @@
 # Finite Growth Planning
 
-The 0.7.0 release candidate adds an optional [endogenous capability frontier](Endogenous-Capability-Frontier).
+The 0.7.0 release adds an optional [endogenous capability frontier](Endogenous-Capability-Frontier).
 The complete action super-catalogue stays finite and immutable; only its model-enabled subset
 changes after declared outcomes. Pass the separate `--frontier` document consistently to the
 growth commands. Without it, the earlier fixed-catalogue behavior is unchanged.
 
-The following frontier commands require the 0.7.0 candidate; the current published package is
-0.6.1. See the [merged source](https://github.com/kadubon/collective-phase-control-fabric/tree/main)
-until the release is published and independently installable from PyPI.
+The following frontier commands are available in the published
+[0.7.0 package](https://pypi.org/project/collective-phase-control-fabric/0.7.0/).
+Install it with `pip install collective-phase-control-fabric==0.7.0`. A fresh base-package
+installation from the public index passed both preparation and frontier-chain examples.
 
 ```text
 cpcf growth example frontier-demo --scenario frontier-chain --json

@@ -1,14 +1,17 @@
 # Bounded Endogenous Capability Frontier Expansion
 
-The CPCF 0.7.0 release candidate supports finite planning in which successful research or preparation can enable
+The CPCF 0.7.0 release supports finite planning in which successful research or preparation can enable
 another action that was declared in advance. That action may enable a verifier or a further
 investment. This is called **Bounded Endogenous Capability Frontier Expansion**.
 
-The current published version is 0.6.1. The candidate is merged on
-[`main`](https://github.com/kadubon/collective-phase-control-fabric/tree/main);
-the examples below require that candidate. PR #10 was merged after all required checks succeeded,
-using the owner's authorized administrator exception. Release-workflow success and a fresh
-public-index installation remain separate, pending publication steps.
+The current published version is [0.7.0](https://pypi.org/project/collective-phase-control-fabric/0.7.0/).
+[PR #10](https://github.com/kadubon/collective-phase-control-fabric/pull/10) was merged after all
+required checks succeeded, using the owner's authorized administrator exception. The
+[release workflow](https://github.com/kadubon/collective-phase-control-fabric/actions/runs/34280433746)
+then passed, including mutation assurance at 87.50% across all 12,284 mutants.
+A fresh public-index installation passed dependency and offline command checks; both archive
+hashes matched PyPI, GitHub assets and SHA256SUMS, with provenance verified against the exact
+release source and workflow invocation.
 
 The feature is a finite model and software-control mechanism. No external empirical acceleration
 experiment was performed. It does not establish real-world capability reproduction, collective
