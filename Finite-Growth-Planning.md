@@ -92,3 +92,11 @@ registration before external use.
 - [Takahashi (2026), Observing and Accelerating Collective Capability Growth](https://doi.org/10.5281/zenodo.22604358)
 - [Evidence and Authority](Evidence-and-Authority)
 - [Operational Profile and Scientific Scope](Operational-Profile-and-Scientific-Scope)
+
+## Fixed-model candidate mode
+
+The 1.0 candidate adds `--epistemic` to select fixed-model observation semantics.
+Without it, the released rectangular-adversarial path remains unchanged. See
+[Epistemic Growth Control](Epistemic-Growth-Control),
+[Information Value](Information-Value), and
+[Checked Workflow Composition](Checked-Workflow-Composition).

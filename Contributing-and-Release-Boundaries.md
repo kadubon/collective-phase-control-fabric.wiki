@@ -68,3 +68,13 @@ overlapping or incomplete shard cannot establish a passing aggregate result.
 Read the repository's [security guidance](https://github.com/kadubon/collective-phase-control-fabric/blob/main/docs/security.md)
 and [release readiness report](https://github.com/kadubon/collective-phase-control-fabric/blob/main/docs/release-readiness.md)
 before publishing changes.
+
+## 1.0 candidate qualification
+
+The 1.0 target remains Beta and adds a maintained public API. All three milestones
+must complete before publication. New critical code must meet the unchanged
+coverage and mutation floors with a complete expanded catalogue; the historical
+0.7 measurements above do not qualify changed source. Actual Wiki updates, normal
+required review/checks, environment approval, OIDC trusted publication and a fresh
+public-index installation are prerequisites. No administrator exception is
+authorized for this release. See [the candidate API](Public-API-1.0).

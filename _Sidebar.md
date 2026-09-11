@@ -13,3 +13,10 @@
 - [Research Basis and Limits](Research-Basis-and-Limits)
 - [Glossary](Glossary)
 - [Contributing and Release Boundaries](Contributing-and-Release-Boundaries)
+
+### 1.0 release candidate
+
+- [Epistemic Growth Control](Epistemic-Growth-Control)
+- [Information Value](Information-Value)
+- [Checked Workflow Composition](Checked-Workflow-Composition)
+- [Maintained Public API](Public-API-1.0)

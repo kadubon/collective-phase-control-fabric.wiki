@@ -80,3 +80,11 @@ See [Execution and Legacy Compatibility](Execution-and-Legacy-Compatibility) and
 - [Source repository](https://github.com/kadubon/collective-phase-control-fabric)
 - [Repository documentation](https://github.com/kadubon/collective-phase-control-fabric/tree/main/docs)
 - [Security reporting policy](https://github.com/kadubon/collective-phase-control-fabric/security/policy)
+
+## 1.0.0 release candidate
+
+The next target adds [Epistemic Growth Control](Epistemic-Growth-Control),
+[Information Value](Information-Value), [Checked Workflow Composition](Checked-Workflow-Composition)
+and a [maintained 1.x API](Public-API-1.0). This work is not yet a published 1.0.0
+release. The current published release above remains 0.7.0. Beta classification,
+normal review/check gates and scientific boundaries remain in force.
