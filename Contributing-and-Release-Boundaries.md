@@ -69,10 +69,10 @@ Read the repository's [security guidance](https://github.com/kadubon/collective-
 and [release readiness report](https://github.com/kadubon/collective-phase-control-fabric/blob/main/docs/release-readiness.md)
 before publishing changes.
 
-## 1.0 candidate qualification
+## 1.0 release qualification
 
-The 1.0 target remains Beta and adds a maintained public API. M8/M9/M10 are
-implemented; publication and fresh public-index verification are still pending.
+Version 1.0 remains Beta and defines a maintained public API. M8/M9/M10 are
+implemented; the release workflow and fresh public-index verification succeeded.
 The owner explicitly authorized an administrator review exception and subsequently
 waived completed mutation qualification for the 1.0.0 merge, release and PyPI
 publication. Local mutation was still incomplete; no passing score is claimed.
@@ -81,5 +81,13 @@ All other platform, integration, coverage, security, provenance and protected Py
 approval checks remain mandatory. The release-only mutation exception is bound to
 v1.0.0 and is visibly recorded as waived/skipped, not passed. Normal CI and future
 versions retain the complete catalogue and 85% gate. See the
-[canonical exception record](https://github.com/kadubon/collective-phase-control-fabric/blob/codex/cpcf-1.0-epistemic-growth/docs/mutation-exception-1.0.md)
-and [candidate API](Public-API-1.0).
+[canonical exception record](https://github.com/kadubon/collective-phase-control-fabric/blob/v1.0.0/docs/mutation-exception-1.0.md)
+and [maintained API](Public-API-1.0).
+
+The release run passed 946 tests with 3 existing optional PostgreSQL-configuration
+skips, 91.39% overall combined coverage, and 96.16% critical combined coverage.
+All 17 critical groups passed their 95% gate. These combined metrics are not
+branch-only percentages. Required PostgreSQL integration passed separately.
+The native mutation report was incomplete (12,951 evaluated / 4,630 incomplete)
+and is not a passing score. The temporary release exception variable was removed
+and the PyPI publication switch restored after successful public verification.

@@ -9,7 +9,7 @@ an offline finite model in which a declared outcome can enable an already declar
 action. Multi-step model activation remains separate from capability admission and external
 execution authority. No external empirical acceleration experiment was performed.
 
-The current published package is [0.7.0 on PyPI](https://pypi.org/project/collective-phase-control-fabric/0.7.0/).
+The preceding release was [0.7.0 on PyPI](https://pypi.org/project/collective-phase-control-fabric/0.7.0/).
 [PR #10](https://github.com/kadubon/collective-phase-control-fabric/pull/10) was merged after all
 13 required checks passed, using the repository owner's authorized administrator exception.
 The [release workflow](https://github.com/kadubon/collective-phase-control-fabric/actions/runs/34280433746)
@@ -81,17 +81,36 @@ See [Execution and Legacy Compatibility](Execution-and-Legacy-Compatibility) and
 - [Repository documentation](https://github.com/kadubon/collective-phase-control-fabric/tree/main/docs)
 - [Security reporting policy](https://github.com/kadubon/collective-phase-control-fabric/security/policy)
 
-## 1.0.0 release candidate
+## CPCF 1.0.0 released
 
-The next target adds [Epistemic Growth Control](Epistemic-Growth-Control),
-[Information Value](Information-Value), [Checked Workflow Composition](Checked-Workflow-Composition)
-and a [maintained 1.x API](Public-API-1.0). This work is not yet a published 1.0.0
-release. The current published release above remains 0.7.0. Beta classification,
-normal review/check gates and scientific boundaries remain in force.
+The current package is [1.0.0 on public PyPI](https://pypi.org/project/collective-phase-control-fabric/1.0.0/).
+It integrates [fixed-model observation control](Epistemic-Growth-Control),
+[prior-free information comparisons](Information-Value),
+[checked primitive workflow composition](Checked-Workflow-Composition),
+and a [maintained 1.x API](Public-API-1.0), while retaining Beta classification.
+
+[PR #11](https://github.com/kadubon/collective-phase-control-fabric/pull/11) implemented
+M8/M9/M10; [PR #12](https://github.com/kadubon/collective-phase-control-fabric/pull/12)
+finalized the release records. The tag binds commit `05b7e115774a2200fb3938ace7efde6a8b2e4786`.
+The [release workflow](https://github.com/kadubon/collective-phase-control-fabric/actions/runs/34687388113)
+succeeded, including OIDC PyPI publication. Mutation was skipped under the explicit
+owner waiver, not passed. Every other required publication check succeeded.
+
+A fresh no-cache public-index installation outside the source checkout passed
+`pip check`, all five import-package versions, and six network-disabled examples:
+preparation, frontier-chain, epistemic-probe, epistemic-information,
+epistemic-composition and epistemic-integrated. Wheel and source archive hashes
+matched PyPI metadata, GitHub assets and SHA256SUMS. Provenance was verified against
+the exact repository, workflow, tag, commit and release run. See the
+[GitHub Release](https://github.com/kadubon/collective-phase-control-fabric/releases/tag/v1.0.0).
+
+No external empirical acceleration experiment was performed. These are finite
+software mechanisms, not evidence of real-world capability reproduction, AGI,
+ASI, causal acceleration or operational assurance.
 
 ### 1.0 qualification exception
 
 The owner explicitly waived completed mutation testing for the 1.0.0 merge and
 publication. This is missing software assurance, not a passing mutation result;
 the local run had not completed. Other required checks and protected publishing
-approval remain mandatory. See the [exception record](https://github.com/kadubon/collective-phase-control-fabric/blob/codex/cpcf-1.0-epistemic-growth/docs/mutation-exception-1.0.md).
+approval remain mandatory. See the [exception record](https://github.com/kadubon/collective-phase-control-fabric/blob/v1.0.0/docs/mutation-exception-1.0.md).

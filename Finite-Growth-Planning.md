@@ -93,9 +93,9 @@ registration before external use.
 - [Evidence and Authority](Evidence-and-Authority)
 - [Operational Profile and Scientific Scope](Operational-Profile-and-Scientific-Scope)
 
-## Fixed-model candidate mode
+## Fixed-model mode in 1.0
 
-The 1.0 candidate adds `--epistemic` to select fixed-model observation semantics.
+Version 1.0 adds `--epistemic` to select fixed-model observation semantics.
 Without it, the released rectangular-adversarial path remains unchanged. See
 [Epistemic Growth Control](Epistemic-Growth-Control),
 [Information Value](Information-Value), and

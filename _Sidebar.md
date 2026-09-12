@@ -14,7 +14,7 @@
 - [Glossary](Glossary)
 - [Contributing and Release Boundaries](Contributing-and-Release-Boundaries)
 
-### 1.0 release candidate
+### 1.0 release
 
 - [Epistemic Growth Control](Epistemic-Growth-Control)
 - [Information Value](Information-Value)

@@ -87,10 +87,10 @@ complete growth window in the new plan.
 The next formal research step is fixed-parameter, set-valued uncertainty with observation-driven
 model-set contraction and prior-free value-of-information planning. It is not part of 0.7.0.
 
-## 1.0 candidate integration
+## 1.0 integration
 
 [Epistemic Growth Control](Epistemic-Growth-Control) maintains frontier state per
 compatible model/ledger pair. An action enabled in only some pairs is not generally
 available. [Workflow composition](Checked-Workflow-Composition) preserves the
 primitive horizon and accumulated depth; new names do not earn growth credit.
-This candidate work does not change the historical scope of 0.7.0 above.
+This release does not change the historical scope of 0.7.0 above.
