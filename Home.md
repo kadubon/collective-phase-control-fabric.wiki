@@ -114,3 +114,9 @@ The owner explicitly waived completed mutation testing for the 1.0.0 merge and
 publication. This is missing software assurance, not a passing mutation result;
 the local run had not completed. Other required checks and protected publishing
 approval remain mandatory. See the [exception record](https://github.com/kadubon/collective-phase-control-fabric/blob/v1.0.0/docs/mutation-exception-1.0.md).
+
+## 1.0.1 qualification
+
+The [1.0.1 qualification work](Mutation-Qualification-1.0.1) strengthens boundary
+regressions and requires the complete mutation gate. The 1.0.0-only waiver is
+historical and does not transfer to this patch. See PR 13 for actual check status.

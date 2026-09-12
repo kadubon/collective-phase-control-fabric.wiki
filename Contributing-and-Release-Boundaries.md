@@ -91,3 +91,7 @@ branch-only percentages. Required PostgreSQL integration passed separately.
 The native mutation report was incomplete (12,951 evaluated / 4,630 incomplete)
 and is not a passing score. The temporary release exception variable was removed
 and the PyPI publication switch restored after successful public verification.
+
+For the 1.0.1 patch, follow [Mutation Qualification](Mutation-Qualification-1.0.1).
+All physical parts must succeed for the same revision. No interrupted 1.0.0
+result can stand in for a missing 1.0.1 result or establish the aggregate score.

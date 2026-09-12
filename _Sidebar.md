@@ -20,3 +20,4 @@
 - [Information Value](Information-Value)
 - [Checked Workflow Composition](Checked-Workflow-Composition)
 - [Maintained Public API](Public-API-1.0)
+- [Mutation Qualification for 1.0.1](Mutation-Qualification-1.0.1)
