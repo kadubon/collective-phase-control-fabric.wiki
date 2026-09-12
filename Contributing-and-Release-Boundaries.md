@@ -71,10 +71,15 @@ before publishing changes.
 
 ## 1.0 candidate qualification
 
-The 1.0 target remains Beta and adds a maintained public API. All three milestones
-must complete before publication. New critical code must meet the unchanged
-coverage and mutation floors with a complete expanded catalogue; the historical
-0.7 measurements above do not qualify changed source. Actual Wiki updates, normal
-required review/checks, environment approval, OIDC trusted publication and a fresh
-public-index installation are prerequisites. No administrator exception is
-authorized for this release. See [the candidate API](Public-API-1.0).
+The 1.0 target remains Beta and adds a maintained public API. M8/M9/M10 are
+implemented; publication and fresh public-index verification are still pending.
+The owner explicitly authorized an administrator review exception and subsequently
+waived completed mutation qualification for the 1.0.0 merge, release and PyPI
+publication. Local mutation was still incomplete; no passing score is claimed.
+
+All other platform, integration, coverage, security, provenance and protected PyPI
+approval checks remain mandatory. The release-only mutation exception is bound to
+v1.0.0 and is visibly recorded as waived/skipped, not passed. Normal CI and future
+versions retain the complete catalogue and 85% gate. See the
+[canonical exception record](https://github.com/kadubon/collective-phase-control-fabric/blob/codex/cpcf-1.0-epistemic-growth/docs/mutation-exception-1.0.md)
+and [candidate API](Public-API-1.0).

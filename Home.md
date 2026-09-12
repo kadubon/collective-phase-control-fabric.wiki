@@ -88,3 +88,10 @@ The next target adds [Epistemic Growth Control](Epistemic-Growth-Control),
 and a [maintained 1.x API](Public-API-1.0). This work is not yet a published 1.0.0
 release. The current published release above remains 0.7.0. Beta classification,
 normal review/check gates and scientific boundaries remain in force.
+
+### 1.0 qualification exception
+
+The owner explicitly waived completed mutation testing for the 1.0.0 merge and
+publication. This is missing software assurance, not a passing mutation result;
+the local run had not completed. Other required checks and protected publishing
+approval remain mandatory. See the [exception record](https://github.com/kadubon/collective-phase-control-fabric/blob/codex/cpcf-1.0-epistemic-growth/docs/mutation-exception-1.0.md).
