@@ -42,3 +42,19 @@ separately. Merge commit: `d38c8fa9f93f185b734cc0f0dbb9653b4f84e0cc`.
 The owner-authorized administrator review exception is not independent review.
 No CI gate was waived. GitHub/PyPI publication and fresh public-index verification
 are the next steps; this qualification record does not claim they have occurred.
+
+
+### Release preflight correction
+
+[PR 14](https://github.com/kadubon/collective-phase-control-fabric/pull/14)
+corrects the isolated release check's expected version from 1.0.0 to 1.0.1
+and adds a package-metadata regression. Its fresh
+[CI run 34730939611](https://github.com/kadubon/collective-phase-control-fabric/actions/runs/34730939611)
+passed all 50 jobs, including all 40 mutation parts: 17,601 mutants,
+15,015 killed, 2,571 survived, 14 timeouts and one with no tests; 85.31%.
+Independent reassembly matched the CI report exactly. All 13 required checks
+passed before the owner-authorized administrator review exception was used.
+This is not independent review and does not waive publication gates.
+
+The final merged source is `340b4899d5b0892e06d7d2c1ab1f1d48df15e981`.
+GitHub release validation and public PyPI installation remain pending.
