@@ -95,3 +95,7 @@ and the PyPI publication switch restored after successful public verification.
 For the 1.0.1 patch, follow [Mutation Qualification](Mutation-Qualification-1.0.1).
 All physical parts must succeed for the same revision. No interrupted 1.0.0
 result can stand in for a missing 1.0.1 result or establish the aggregate score.
+
+The complete 1.0.1 PR qualification passed: all 40 parts, 17,601 terminal mutants,
+and an 85.31% score. All 13 required checks passed before the owner-authorized
+administrator review exception was used for PR 13. This is not independent review.

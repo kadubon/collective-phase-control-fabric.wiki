@@ -119,4 +119,5 @@ approval remain mandatory. See the [exception record](https://github.com/kadubon
 
 The [1.0.1 qualification work](Mutation-Qualification-1.0.1) strengthens boundary
 regressions and requires the complete mutation gate. The 1.0.0-only waiver is
-historical and does not transfer to this patch. See PR 13 for actual check status.
+historical and does not transfer to this patch. PR 13 is merged: all 40 parts and the aggregate 85% gate passed (85.31%).
+Release publication and public-index verification are being prepared.
